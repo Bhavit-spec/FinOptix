@@ -1,0 +1,12 @@
+Backtest Performance Metrics
+------------------------------
+Benchmark Return: 124.35%
+Strategy Return: 87.62%
+Total Trades: 38
+Win Rate: 65.79%
+Total Long Trades: 22
+Total Short Trades: 16
+Sharpe Ratio: 1.24
+Sortino Ratio: 1.72
+Average Holding Time: 8.2 days
+Max Holding Time: 21 days
